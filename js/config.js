@@ -11,7 +11,7 @@ window.FG.config = {
   whatsapp: '5585999210105',
 
   // Mensagem padrão ao abrir o WhatsApp (links sem mensagem própria)
-  whatsappMensagem: 'Olá, FG Climatizadores! Vim pelo site e gostaria de mais informações.',
+  whatsappMensagem: 'Olá, Fg Climatizadores! Vi o site e gostaria de solicitar um orçamento de climatização para o meu evento.\n\nData do evento:\nLocal (Buffet,Residência,Empresa):\nHorário início e fim:\nQuantas máquinas:',
 
   // Telefone exibido e usado nos links tel: — o mesmo número do WhatsApp
   telefone: '5585999210105',
